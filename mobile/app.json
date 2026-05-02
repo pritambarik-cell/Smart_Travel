@@ -29,7 +29,9 @@
       },
       "permissions": [
         "ACCESS_FINE_LOCATION",
-        "ACCESS_COARSE_LOCATION"
+        "ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
       ],
       "edgeToEdgeEnabled": true
     },
@@ -44,6 +46,12 @@
           "locationAlwaysAndWhenInUsePermission": "Allow Smart Travel to use your location for GPS trip tracking."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "bc1aaa44-e8c6-40c6-b41a-c354a0630a08"
+      }
+    },
+    "owner": "gtspritambarik"
   }
 }
